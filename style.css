@@ -1,0 +1,331 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 15px 30px;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff3c3c;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* Responsive behavior */
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .nav-links a {
+    padding: 8px 0;
+  }
+}
+/* styles */
+.hero-slider {
+  padding-top: 70px; /* Same as navbar height */
+}
+
+.hero-slider {
+  position: relative;
+  height: 76vh; /* Full screen height */
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;       /* Ensures image covers entire area */
+  background-position: center;  /* Keeps image centered */
+  background-repeat: no-repeat; /* Prevents tiling */
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+  z-index: 1;
+}
+
+/* Example images */
+.slide:nth-child(1) {
+  background-image: url('https://th.bing.com/th/id/R.316bb34a725c36995f85c01d3f8a0b7e?rik=yjf%2fa02h7Fjn%2bg&riu=http%3a%2f%2fimages4.fanpop.com%2fimage%2fphotos%2f20600000%2fhimym-how-i-met-your-mother-20633153-1600-1280.jpg&ehk=e%2bCVTskWc9nW7H%2fTSdBIC18MH9SHchzOKKuaKjOPOxk%3d&risl=&pid=ImgRaw&r=0');
+}
+
+.slide:nth-child(2) {
+  background-image: url('https://m.media-amazon.com/images/M/MV5BNDVkYjU0MzctMWRmZi00NTkxLTgwZWEtOWVhYjZlYjllYmU4XkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_FMjpg_UX1000_.jpg');
+}
+
+.slide:nth-child(3) {
+  background-image: url('https://th.bing.com/th/id/R.b45531bdb85cf06f7dca8963b2702320?rik=Jj5WD%2fUqgCcWvQ&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fHpoRs5Q.jpg&ehk=7%2ftiwHnO9cO4mOD5pRlJTsIYq2MRzy1L1TVP7beXMj0%3d&risl=&pid=ImgRaw&r=0');
+}
+
+.overlay {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px 30px;
+  border-radius: 8px;
+}
+
+.overlay h1 {
+  font-size: 36px;
+  margin: 0;
+}
+/* faq section */
+.faq-section {
+  max-width: 1500px;
+  margin: 60px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: yellow;
+}
+
+.faq-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: yellow;
+}
+
+.faq-item {
+  border-bottom: 1px solid #444;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  background-color: #111;
+  border: none;
+  padding: 18px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: yellow;
+  transition: background 0.3s ease;
+  border-radius: 6px;
+}
+
+.faq-question:hover {
+  background-color: #222;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+  background-color: #000;
+  padding: 0 20px;
+  color: yellow;
+}
+
+.faq-answer p {
+  margin: 15px 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+
+/* Footer styles */
+.footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.icon {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #ccc;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.icon.instagram:hover {
+  background-color: #e1306c;
+  color: #fff;
+}
+
+.icon.twitter:hover {
+  background-color: #1da1f2;
+  color: #fff;
+}
+
+.icon.youtube:hover {
+  background-color: #ff0000;
+  color: #fff;
+}
+
+.footer-credit {
+  margin: 0;
+}
+/* subscription form */
+.subscribe-section h2 {
+  color: #fff; /* or use a lighter shade like #f5f5f5 */
+}
+
+.subscribe-section {
+  background-color: black;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.subscribe-section h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+#subscribe-form {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+#subscribe-form input {
+  padding: 10px;
+  font-size: 16px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#subscribe-form button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff3c3c;
+  color: #ffeb3b;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#subscribe-form button:hover {
+  background-color: #e62e2e;
+}
+
+#response-message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ffeb3b;
+}
+
+/* MOVIES SECTION */
+#movies {
+  padding: 40px 20px;
+  background-color:  black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#movies h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.movies-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.movie-card {
+  background-color: black;
+  color: #eee;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 180px;
+  padding: 10px;
+  text-align: center;
+}
+
+.movie-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.movie-title {
+  margin-top: 10px;
+  font-size: 16px;
+  color: #ffeb3b;
+
+}
+/* Ensure both sections have black backgrounds */
+.subscribe-section,
+.faq-section {
+  background-color: #000;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove margin from the bottom of subscribe and top of FAQ */
+.subscribe-section {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.faq-section {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+/* Optional: remove any body or container background */
+body {
+  background-color: #000;
+}
+
